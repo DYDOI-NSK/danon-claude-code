@@ -1,6 +1,6 @@
 {
   "name": "danon-claude-code",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "private": true,
   "description": "Dev tooling for the repo (not part of the plugin, which lives in plugins/danon)",
   "scripts": {
