@@ -17,13 +17,15 @@
 
 ## Что внутри
 
-| Папка                               | Содержимое                                                                                                                                                        |
-| ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `plugins/danon/agents/`             | architect, build-error-resolver, code-reviewer, planner, refactor-cleaner, security-reviewer, silent-failure-hunter, tdd-guide, typescript-reviewer, vue-reviewer |
-| `plugins/danon/skills/`             | context-budget, e2e-testing, ecc-guide, git-workflow, search-first, strategic-compact, tdd-workflow, verification-loop, vite-patterns, vue-patterns               |
-| `plugins/danon/rules/`              | common, typescript, vue, web                                                                                                                                      |
-| `plugins/danon/hooks/hooks.json`    | см. ниже                                                                                                                                                          |
-| `plugins/danon/scripts/{hooks,lib}` | скрипты хуков ECC и их зависимости (Node, без npm-пакетов)                                                                                                        |
+| Папка                               | Содержимое                                                                                                                                                         |
+| ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `plugins/danon/agents/`             | architect, build-error-resolver, code-reviewer, planner, refactor-cleaner, security-reviewer, silent-failure-hunter, tdd-guide, typescript-reviewer, vue-reviewer  |
+| `plugins/danon/skills/`             | context-budget, e2e-testing, ecc-guide, gauntlet-loop, git-workflow, search-first, strategic-compact, tdd-workflow, verification-loop, vite-patterns, vue-patterns |
+| `plugins/danon/rules/`              | common, typescript, vue, web                                                                                                                                       |
+| `plugins/danon/hooks/hooks.json`    | см. ниже                                                                                                                                                           |
+| `plugins/danon/scripts/{hooks,lib}` | скрипты хуков ECC и их зависимости (Node, без npm-пакетов)                                                                                                         |
+
+Скилл `gauntlet-loop` взят из [robonuggets/gauntlet-loop](https://github.com/robonuggets/gauntlet-loop) (техника Matt Shumer) и распространяется под CC BY 4.0, а не MIT.
 
 Агенты вызываются как `danon:<агент>`, скиллы — как `/danon:<скилл>`. Справочник по содержимому плагина — `/danon:ecc-guide`.
 
